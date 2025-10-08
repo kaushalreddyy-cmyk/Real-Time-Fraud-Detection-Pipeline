@@ -1,0 +1,1 @@
+Designed and implemented a real-time, event-driven fraud detection pipeline using Apache Kafka and Python to process a continuous stream of financial transactions and identify suspicious activity based on predefined rules.
